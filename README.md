@@ -42,8 +42,7 @@ startup (`_selftest_gradients()`); the script aborts if this check fails.
 | `requirements.txt` | Python dependencies. |
 | `LICENSE` | MIT license. |
 | `CITATION.cff` | Machine-readable citation metadata (software + paper). |
-| `.zenodo.json` | Additional Zenodo deposit metadata (keywords, related paper DOI). |
-| `results/` | The paper's Table I/II and Figs. 1-6 are all from run `paper_final_v3` (`--gate-time 180 --run-id paper_final_v3 --mode compare-qtrl`, `Nt=360`, 8 multi-start restarts). |
+| `results.zip` | The paper's Table I/II and Figs. 1-6 are all from run `paper_final_v3` (`--gate-time 180 --run-id paper_final_v3 --mode compare-qtrl`, `Nt=360`, 8 multi-start restarts). |
 
 ## Requirements
 
@@ -164,6 +163,6 @@ From the paper's Acknowledgments section: the author thanks Dr. Boxi Li
 and Dr. Veronika Kurth (RIKEN) for guidance on the QuTiP-based Lindbladian
 and `qutip_qtrl` simulations used in this work, and R. F. Parcelas Resina
 dos Santos for mentorship throughout the project. This research was
-supported by the Lumiere Research Breakthrough Scholar Fellowship where the author recieved full financial aid. The author also thanks
+supported by the Lumiere Research Breakthrough Scholar Fellowship where the author received full financial aid. The author also thanks
 Raul for early guidance on open quantum systems and quantum optimal
 control.
